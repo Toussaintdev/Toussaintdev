@@ -67,7 +67,7 @@ I enjoy understanding how things work under the hood, designing reliable systems
 ### 🎨 Frontend & Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,reactnative,tailwind" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,reactnative,flutter,tailwind" />
 </p>
 
 ### 🗄️ Databases & Data Technologies
